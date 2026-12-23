@@ -1,0 +1,2 @@
+const play=document.getElementById('play-trailer');
+if(play)play.addEventListener('click',()=>{const frame=document.createElement('iframe');frame.src='https://www.youtube-nocookie.com/embed/hyehYpN292Q?autoplay=1';frame.title='Do All Daddies Have Gray Suits? — Trailer';frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';frame.referrerPolicy='strict-origin-when-cross-origin';frame.allowFullscreen=true;document.getElementById('trailer-stage').replaceChildren(frame);});
