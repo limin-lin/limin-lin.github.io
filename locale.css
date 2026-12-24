@@ -1,0 +1,5 @@
+.site-header .language-options a { display: block; width: 100%; min-height: 44px; padding: .55rem .7rem; text-align: left; border: 0; }
+.language-options a[aria-current="true"] { background: var(--ice); }
+.language-options a[aria-current="true"]::after { content: '✓'; float: right; }
+.language-options a:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; background: var(--signal); }
+.site-header .language-options a{font-size:.85rem;color:var(--ink);cursor:pointer;white-space:nowrap}.site-header .language-options a:hover{background:var(--signal)}
